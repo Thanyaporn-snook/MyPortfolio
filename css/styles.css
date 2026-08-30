@@ -479,7 +479,7 @@ footer {
 /* Project Gallery */
 .project-gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
     margin-top: 2.5rem;
 }
@@ -581,4 +581,9 @@ footer {
     .education-card { flex-direction: column; gap: 2rem; }
     .project-header { flex-direction: column; }
     .btn-secondary { margin-left: 0; margin-top: 1rem; }
+    .project-gallery { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+    .project-gallery { grid-template-columns: 1fr; }
 }
